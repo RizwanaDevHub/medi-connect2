@@ -1,0 +1,1463 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>MediConnect – Healthcare & Teleconsultation Platform</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/css/bootstrap.min.css"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+  <link rel="stylesheet" href="styles.css"/>
+</head>
+<body>
+
+<!-- ============================================
+     LOADER
+     ============================================ -->
+<div id="loader">
+  <div class="loader-content">
+    <div class="loader-logo"><i class="fas fa-heartbeat"></i> MediConnect</div>
+    <div class="loader-spinner"></div>
+  </div>
+</div>
+
+<!-- ============================================
+     NAVBAR
+     ============================================ -->
+<nav class="navbar navbar-expand-lg">
+  <div class="container">
+    <a class="navbar-brand" href="#" data-page="home">
+      <i class="fas fa-heartbeat"></i> MediConnect
+    </a>
+    <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav mx-auto gap-1">
+        <li class="nav-item"><a class="nav-link active" href="#" data-page="home">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="#" data-page="doctors">Doctors</a></li>
+        <li class="nav-item"><a class="nav-link" href="#" data-page="appointments">Appointments</a></li>
+        <li class="nav-item"><a class="nav-link" href="#" data-page="teleconsultation">Consultation</a></li>
+        <li class="nav-item"><a class="nav-link" href="#" data-page="notifications">Reminders</a></li>
+        <li class="nav-item"><a class="nav-link" href="#" data-page="feedback">Feedback</a></li>
+      </ul>
+      <div class="d-flex align-items-center gap-2">
+        <button class="theme-toggle" onclick="toggleTheme()"><i class="theme-icon fas fa-moon"></i></button>
+        <a class="btn-nav-login nav-link" href="#" data-page="login">Login</a>
+        <a class="btn-nav-register nav-link" href="#" data-page="register">Register</a>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<!-- ============================================
+     HOME PAGE
+     ============================================ -->
+<section id="home" class="page-section active">
+
+  <!-- Hero -->
+  <div class="hero">
+    <div class="container position-relative" style="z-index:2">
+      <div class="row align-items-center">
+        <div class="col-lg-6">
+          <div class="hero-badge"><i class="fas fa-shield-alt"></i> Trusted Healthcare Platform</div>
+          <h1>Your Health,<br>Our <span>Priority</span> — Anytime, Anywhere</h1>
+          <p class="hero-text">Connect with top certified doctors, book appointments instantly, and get quality teleconsultations from the comfort of your home.</p>
+          <div class="hero-buttons">
+            <a class="btn-hero-primary" href="#" data-page="doctors"><i class="fas fa-search"></i> Find a Doctor</a>
+            <a class="btn-hero-secondary" href="#" data-page="appointments"><i class="fas fa-calendar-plus"></i> Book Appointment</a>
+            <a class="btn-hero-primary" href="#" data-page="teleconsultation" style="background:linear-gradient(135deg,var(--secondary),var(--secondary-dark));box-shadow:0 8px 25px rgba(16,185,129,0.35)"><i class="fas fa-video"></i> Consult Now</a>
+          </div>
+          <div class="hero-stats">
+            <div class="stat-item">
+              <span class="stat-number counter" data-target="500" data-suffix="+">500+</span>
+              <span class="stat-label">Doctors</span>
+            </div>
+            <div class="stat-item" style="border-left:1px solid var(--gray-200);padding-left:2rem">
+              <span class="stat-number counter" data-target="50000" data-suffix="+">50K+</span>
+              <span class="stat-label">Patients</span>
+            </div>
+            <div class="stat-item" style="border-left:1px solid var(--gray-200);padding-left:2rem">
+              <span class="stat-number counter" data-target="98" data-suffix="%">98%</span>
+              <span class="stat-label">Satisfaction</span>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-6">
+          <div class="hero-image-wrap">
+            <div class="hero-image-card">
+              <div class="hero-img-placeholder">
+                <i class="fas fa-user-md"></i>
+                <div style="text-align:center">
+                  <div style="font-weight:700;font-size:1.1rem;color:var(--gray-700)">Expert Medical Care</div>
+                  <div style="font-size:0.85rem;color:var(--gray-400)">Connect with specialists instantly</div>
+                </div>
+              </div>
+            </div>
+            <div class="hero-floating-card card-1">
+              <div class="floating-icon green"><i class="fas fa-check"></i></div>
+              <div class="floating-info"><strong>Appointment Confirmed</strong><span>Dr. Sarah Johnson • 10:00 AM</span></div>
+            </div>
+            <div class="hero-floating-card card-2">
+              <div class="floating-icon blue"><i class="fas fa-video"></i></div>
+              <div class="floating-info"><strong>Video Call Ready</strong><span>Start your consultation</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Features -->
+  <div class="features">
+    <div class="container">
+      <div class="text-center mb-5 animate-in">
+        <div class="section-badge mx-auto"><i class="fas fa-star"></i> Our Features</div>
+        <h2 class="section-title">Everything You Need for <br>Better Healthcare</h2>
+        <p class="section-sub mx-auto">From finding the right doctor to getting prescriptions online — all in one place.</p>
+      </div>
+      <div class="row g-4">
+        <div class="col-md-6 col-lg-3 animate-in delay-1">
+          <div class="feature-card">
+            <div class="feature-icon blue"><i class="fas fa-user-md"></i></div>
+            <h4>Doctor Availability</h4>
+            <p>Check real-time availability of certified specialists across 40+ medical disciplines.</p>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-3 animate-in delay-2">
+          <div class="feature-card">
+            <div class="feature-icon green"><i class="fas fa-video"></i></div>
+            <h4>Online Consultation</h4>
+            <p>HD video consultations with secure, encrypted connections from any device.</p>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-3 animate-in delay-3">
+          <div class="feature-card">
+            <div class="feature-icon purple"><i class="fas fa-bell"></i></div>
+            <h4>Smart Notifications</h4>
+            <p>Get timely reminders for appointments, medications, and prescription refills.</p>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-3 animate-in delay-4">
+          <div class="feature-card">
+            <div class="feature-icon orange"><i class="fas fa-comment-medical"></i></div>
+            <h4>Patient Feedback</h4>
+            <p>Rate your experience and help others find the best healthcare providers.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- About -->
+  <div class="about">
+    <div class="container">
+      <div class="row align-items-center g-5">
+        <div class="col-lg-5 animate-in">
+          <div class="about-img"><i class="fas fa-hospital-user"></i></div>
+        </div>
+        <div class="col-lg-7 animate-in delay-2">
+          <div class="section-badge"><i class="fas fa-info-circle"></i> About Us</div>
+          <h2 class="section-title">Revolutionizing Healthcare <br>One Consultation at a Time</h2>
+          <p style="color:var(--gray-500);margin-bottom:1.5rem;line-height:1.8">MediConnect bridges the gap between patients and healthcare professionals. Our HIPAA-compliant platform ensures your health data is safe while giving you 24/7 access to quality medical care.</p>
+          <ul class="check-list">
+            <li><i class="fas fa-check-circle"></i> Board-certified doctors across all specializations</li>
+            <li><i class="fas fa-check-circle"></i> 256-bit encrypted consultations & data storage</li>
+            <li><i class="fas fa-check-circle"></i> Digital prescriptions & medical reports</li>
+            <li><i class="fas fa-check-circle"></i> 24/7 emergency teleconsultation support</li>
+            <li><i class="fas fa-check-circle"></i> Multi-language support for diverse patients</li>
+          </ul>
+          <a href="#" data-page="doctors" class="btn-hero-primary mt-3" style="display:inline-flex;width:auto">
+            <i class="fas fa-arrow-right"></i> Explore Doctors
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Contact -->
+  <section style="padding:5rem 0">
+    <div class="container">
+      <div class="text-center mb-5 animate-in">
+        <div class="section-badge mx-auto"><i class="fas fa-headset"></i> Contact Us</div>
+        <h2 class="section-title">Get in Touch</h2>
+        <p class="section-sub mx-auto">We're here to help you 24/7. Reach out through any channel.</p>
+      </div>
+      <div class="row g-4">
+        <div class="col-md-4 animate-in delay-1">
+          <div class="contact-card">
+            <div class="contact-icon"><i class="fas fa-phone"></i></div>
+            <h6 style="font-weight:700;color:var(--gray-800);margin-bottom:0.5rem">Emergency Helpline</h6>
+            <p style="color:var(--gray-400);font-size:0.88rem;margin-bottom:0.5rem">Available 24/7 for emergencies</p>
+            <a href="tel:+1800123456" style="color:var(--primary);font-weight:700;text-decoration:none">+1 800 123 4567</a>
+          </div>
+        </div>
+        <div class="col-md-4 animate-in delay-2">
+          <div class="contact-card">
+            <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+            <h6 style="font-weight:700;color:var(--gray-800);margin-bottom:0.5rem">Email Support</h6>
+            <p style="color:var(--gray-400);font-size:0.88rem;margin-bottom:0.5rem">Response within 2 hours</p>
+            <a href="mailto:support@mediconnect.com" style="color:var(--primary);font-weight:700;text-decoration:none">support@mediconnect.com</a>
+          </div>
+        </div>
+        <div class="col-md-4 animate-in delay-3">
+          <div class="contact-card">
+            <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+            <h6 style="font-weight:700;color:var(--gray-800);margin-bottom:0.5rem">Our Address</h6>
+            <p style="color:var(--gray-400);font-size:0.88rem;margin-bottom:0.5rem">Headquarters</p>
+            <span style="color:var(--primary);font-weight:700">123 MediCenter Blvd, NY 10001</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="row g-5">
+        <div class="col-lg-4">
+          <div class="footer-brand"><i class="fas fa-heartbeat"></i> MediConnect</div>
+          <p style="font-size:0.88rem;line-height:1.8;margin-bottom:1.5rem">Your trusted healthcare partner. Connecting patients with certified doctors for seamless, quality medical care.</p>
+          <div class="social-links">
+            <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+            <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+            <a href="#" class="social-link"><i class="fab fa-linkedin-in"></i></a>
+            <a href="#" class="social-link"><i class="fab fa-youtube"></i></a>
+          </div>
+        </div>
+        <div class="col-lg-2 col-md-4">
+          <h6>Quick Links</h6>
+          <ul class="footer-links">
+            <li><a href="#" data-page="home">Home</a></li>
+            <li><a href="#" data-page="doctors">Find Doctors</a></li>
+            <li><a href="#" data-page="appointments">Appointments</a></li>
+            <li><a href="#" data-page="teleconsultation">Teleconsult</a></li>
+            <li><a href="#" data-page="feedback">Feedback</a></li>
+          </ul>
+        </div>
+        <div class="col-lg-2 col-md-4">
+          <h6>Specialties</h6>
+          <ul class="footer-links">
+            <li><a href="#">Cardiology</a></li>
+            <li><a href="#">Dermatology</a></li>
+            <li><a href="#">Neurology</a></li>
+            <li><a href="#">Pediatrics</a></li>
+            <li><a href="#">Orthopedics</a></li>
+          </ul>
+        </div>
+        <div class="col-lg-4 col-md-4">
+          <h6>Newsletter</h6>
+          <p style="font-size:0.85rem;margin-bottom:1rem">Stay updated with health tips and platform news.</p>
+          <div class="d-flex gap-2">
+            <input type="email" placeholder="Enter your email" style="flex:1;padding:0.65rem 1rem;border:1px solid rgba(255,255,255,0.1);border-radius:8px;background:rgba(255,255,255,0.06);color:white;font-size:0.85rem;">
+            <button onclick="showToast('success','Subscribed!','You\'ll receive our health updates.')" style="padding:0.65rem 1.1rem;background:var(--primary);color:white;border:none;border-radius:8px;cursor:pointer;font-size:0.85rem;font-weight:600">Subscribe</button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">© 2025 MediConnect. All rights reserved. | Privacy Policy | Terms of Service | HIPAA Compliant</div>
+    </div>
+  </footer>
+
+</section>
+
+<!-- ============================================
+     REGISTER PAGE
+     ============================================ -->
+<section id="register" class="page-section">
+  <div class="page-header">
+    <div class="container">
+      <h1><i class="fas fa-user-plus me-2"></i>Create Your Account</h1>
+      <p>Join thousands of patients and doctors on MediConnect</p>
+      <div class="breadcrumb-custom">
+        <a href="#" data-page="home">Home</a>
+        <span>/</span>
+        <span class="current">Register</span>
+      </div>
+    </div>
+  </div>
+  <div style="padding:3rem 0;background:var(--gray-50)">
+    <div class="container">
+      <div class="row justify-content-center">
+        <div class="col-lg-8">
+          <div class="form-card animate-in">
+            <div class="text-center mb-4">
+              <div style="width:64px;height:64px;border-radius:50%;background:var(--primary-light);color:var(--primary);display:flex;align-items:center;justify-content:center;font-size:1.6rem;margin:0 auto 1rem">
+                <i class="fas fa-user-plus"></i>
+              </div>
+              <h3 style="font-family:var(--font-display);font-weight:700;color:var(--gray-900)">Create Account</h3>
+              <p style="color:var(--gray-400);font-size:0.9rem">Fill in the details below to get started</p>
+            </div>
+
+            <!-- Role toggle -->
+            <div class="d-flex gap-2 p-1 mb-4" style="background:var(--gray-100);border-radius:12px">
+              <button onclick="setRole('patient')" id="rolePatientBtn" class="flex-1 py-2 rounded-3 border-0 font-weight-600 transition" style="flex:1;background:white;color:var(--primary);font-weight:600;cursor:pointer;padding:0.6rem;border-radius:8px;box-shadow:var(--shadow-sm)">
+                <i class="fas fa-user me-2"></i>Patient
+              </button>
+              <button onclick="setRole('doctor')" id="roleDoctorBtn" class="flex-1 py-2 rounded-3 border-0 transition" style="flex:1;background:transparent;color:var(--gray-400);font-weight:600;cursor:pointer;padding:0.6rem;border-radius:8px;">
+                <i class="fas fa-user-md me-2"></i>Doctor
+              </button>
+            </div>
+
+            <form id="registerForm">
+              <input type="hidden" id="userRole" value="patient">
+              <div class="row g-3">
+                <div class="col-md-6">
+                  <label class="form-label"><i class="fas fa-user me-1" style="color:var(--primary)"></i> Full Name *</label>
+                  <input type="text" class="form-control" id="regName" placeholder="John Doe" required>
+                </div>
+                <div class="col-md-6">
+                  <label class="form-label"><i class="fas fa-envelope me-1" style="color:var(--primary)"></i> Email Address *</label>
+                  <input type="email" class="form-control" id="regEmail" placeholder="john@example.com" required>
+                </div>
+                <div class="col-md-6">
+                  <label class="form-label"><i class="fas fa-phone me-1" style="color:var(--primary)"></i> Phone Number</label>
+                  <input type="tel" class="form-control" placeholder="+1 (555) 000-0000">
+                </div>
+                <div class="col-md-6">
+                  <label class="form-label"><i class="fas fa-birthday-cake me-1" style="color:var(--primary)"></i> Age</label>
+                  <input type="number" class="form-control" placeholder="25" min="1" max="120">
+                </div>
+                <div class="col-md-6">
+                  <label class="form-label"><i class="fas fa-venus-mars me-1" style="color:var(--primary)"></i> Gender</label>
+                  <select class="form-select">
+                    <option value="">Select Gender</option>
+                    <option>Male</option>
+                    <option>Female</option>
+                    <option>Non-binary</option>
+                    <option>Prefer not to say</option>
+                  </select>
+                </div>
+                <div class="col-md-6">
+                  <label class="form-label"><i class="fas fa-lock me-1" style="color:var(--primary)"></i> Password *</label>
+                  <input type="password" class="form-control" id="regPass" placeholder="Min. 6 characters" required>
+                </div>
+                <div class="col-md-6">
+                  <label class="form-label"><i class="fas fa-lock me-1" style="color:var(--primary)"></i> Confirm Password *</label>
+                  <input type="password" class="form-control" id="regConfirm" placeholder="Re-enter password" required>
+                </div>
+                <div id="doctorFields" style="display:none" class="col-12">
+                  <div class="row g-3">
+                    <div class="col-md-6">
+                      <label class="form-label"><i class="fas fa-stethoscope me-1" style="color:var(--primary)"></i> Specialization</label>
+                      <select class="form-select">
+                        <option>Select Specialization</option>
+                        <option>Cardiology</option>
+                        <option>Dermatology</option>
+                        <option>Neurology</option>
+                        <option>Pediatrics</option>
+                        <option>Orthopedics</option>
+                        <option>Gynecology</option>
+                        <option>Psychiatry</option>
+                        <option>General Medicine</option>
+                      </select>
+                    </div>
+                    <div class="col-md-6">
+                      <label class="form-label"><i class="fas fa-briefcase-medical me-1" style="color:var(--primary)"></i> Years of Experience</label>
+                      <input type="number" class="form-control" placeholder="e.g. 8" min="0">
+                    </div>
+                    <div class="col-12">
+                      <label class="form-label"><i class="fas fa-certificate me-1" style="color:var(--primary)"></i> Medical License Number</label>
+                      <input type="text" class="form-control" placeholder="MD-XXXXXX">
+                    </div>
+                  </div>
+                </div>
+                <div class="col-12">
+                  <div style="display:flex;align-items:flex-start;gap:0.75rem">
+                    <input type="checkbox" id="termsCheck" style="margin-top:0.2rem;accent-color:var(--primary)" required>
+                    <label for="termsCheck" style="font-size:0.85rem;color:var(--gray-500)">I agree to the <a href="#" style="color:var(--primary);font-weight:600">Terms of Service</a> and <a href="#" style="color:var(--primary);font-weight:600">Privacy Policy</a>. I understand that my health data will be handled in accordance with HIPAA regulations.</label>
+                  </div>
+                </div>
+                <div class="col-12 mt-2">
+                  <button type="submit" class="btn-primary-custom">
+                    <i class="fas fa-user-plus"></i> Create Account
+                  </button>
+                </div>
+              </div>
+            </form>
+
+            <div class="auth-divider">Already have an account?</div>
+            <button onclick="showPage('login')" class="btn-secondary-custom" style="width:100%">
+              <i class="fas fa-sign-in-alt me-2"></i>Sign In Instead
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================
+     LOGIN PAGE
+     ============================================ -->
+<section id="login" class="page-section">
+  <div class="page-header">
+    <div class="container">
+      <h1><i class="fas fa-sign-in-alt me-2"></i>Welcome Back</h1>
+      <p>Sign in to your MediConnect account</p>
+    </div>
+  </div>
+  <div style="padding:3rem 0;background:var(--gray-50)">
+    <div class="container">
+      <div class="row justify-content-center">
+        <div class="col-lg-5">
+          <div class="form-card animate-in">
+            <div class="text-center mb-4">
+              <div style="width:64px;height:64px;border-radius:50%;background:var(--primary-light);color:var(--primary);display:flex;align-items:center;justify-content:center;font-size:1.6rem;margin:0 auto 1rem">
+                <i class="fas fa-heartbeat"></i>
+              </div>
+              <h3 style="font-family:var(--font-display);font-weight:700;color:var(--gray-900)">Sign In</h3>
+              <p style="color:var(--gray-400);font-size:0.9rem">Enter your credentials to continue</p>
+            </div>
+            <form id="loginForm">
+              <div class="mb-3">
+                <label class="form-label"><i class="fas fa-envelope me-1" style="color:var(--primary)"></i> Email Address</label>
+                <input type="email" class="form-control" id="loginEmail" placeholder="you@example.com" required>
+              </div>
+              <div class="mb-3">
+                <label class="form-label" style="display:flex;justify-content:space-between">
+                  <span><i class="fas fa-lock me-1" style="color:var(--primary)"></i> Password</span>
+                  <a href="#" style="color:var(--primary);font-size:0.82rem;font-weight:600;text-decoration:none">Forgot Password?</a>
+                </label>
+                <input type="password" class="form-control" id="loginPass" placeholder="Your password" required>
+              </div>
+              <div class="mb-4" style="display:flex;align-items:center;gap:0.5rem">
+                <input type="checkbox" id="rememberMe" style="accent-color:var(--primary)">
+                <label for="rememberMe" style="font-size:0.85rem;color:var(--gray-500)">Remember me for 30 days</label>
+              </div>
+              <button type="submit" class="btn-primary-custom">
+                <i class="fas fa-sign-in-alt"></i> Sign In
+              </button>
+            </form>
+
+            <div class="auth-divider" style="margin:1.5rem 0">Or continue with</div>
+
+            <div class="d-flex gap-2 mb-4">
+              <button onclick="showToast('info','Google Login','OAuth integration in progress.')" style="flex:1;padding:0.7rem;border:1.5px solid var(--gray-200);border-radius:10px;background:white;cursor:pointer;font-size:0.85rem;font-weight:600;color:var(--gray-600);display:flex;align-items:center;justify-content:center;gap:0.5rem;transition:all 0.3s">
+                <i class="fab fa-google" style="color:#ea4335"></i> Google
+              </button>
+              <button onclick="showToast('info','Apple Login','OAuth integration in progress.')" style="flex:1;padding:0.7rem;border:1.5px solid var(--gray-200);border-radius:10px;background:white;cursor:pointer;font-size:0.85rem;font-weight:600;color:var(--gray-600);display:flex;align-items:center;justify-content:center;gap:0.5rem;transition:all 0.3s">
+                <i class="fab fa-apple" style="color:var(--gray-800)"></i> Apple
+              </button>
+            </div>
+
+            <p style="text-align:center;font-size:0.85rem;color:var(--gray-400)">
+              Don't have an account?
+              <a href="#" data-page="register" style="color:var(--primary);font-weight:600;text-decoration:none">Create one free</a>
+            </p>
+
+            <!-- Quick login links for demo -->
+            <div style="margin-top:1.5rem;padding:1rem;background:var(--gray-50);border-radius:10px;border:1px dashed var(--gray-200)">
+              <div style="font-size:0.78rem;font-weight:600;color:var(--gray-400);text-transform:uppercase;letter-spacing:0.06em;margin-bottom:0.75rem">Demo Access</div>
+              <div class="d-flex gap-2">
+                <button onclick="showPage('patient-dashboard')" style="flex:1;padding:0.5rem;background:var(--primary-light);color:var(--primary);border:none;border-radius:8px;font-size:0.8rem;font-weight:600;cursor:pointer">
+                  <i class="fas fa-user me-1"></i>Patient View
+                </button>
+                <button onclick="showPage('doctor-dashboard')" style="flex:1;padding:0.5rem;background:#d1fae5;color:var(--secondary);border:none;border-radius:8px;font-size:0.8rem;font-weight:600;cursor:pointer">
+                  <i class="fas fa-user-md me-1"></i>Doctor View
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================
+     DOCTORS LISTING
+     ============================================ -->
+<section id="doctors" class="page-section">
+  <div class="page-header">
+    <div class="container">
+      <h1><i class="fas fa-stethoscope me-2"></i>Our Doctors</h1>
+      <p>Find and connect with top certified medical specialists</p>
+      <div class="breadcrumb-custom">
+        <a href="#" data-page="home">Home</a><span>/</span><span class="current">Doctors</span>
+      </div>
+    </div>
+  </div>
+  <div style="padding:3rem 0;background:var(--gray-50)">
+    <div class="container">
+      <!-- Search & Filter -->
+      <div class="search-bar-wrap animate-in">
+        <div class="row g-3 align-items-end">
+          <div class="col-md-5">
+            <label class="form-label" style="font-size:0.82rem;font-weight:600;color:var(--gray-500)">Search Doctors</label>
+            <div class="search-input-wrap">
+              <i class="fas fa-search"></i>
+              <input type="text" class="search-input" id="doctorSearch" placeholder="Search by name or specialization...">
+            </div>
+          </div>
+          <div class="col-md-3">
+            <label class="form-label" style="font-size:0.82rem;font-weight:600;color:var(--gray-500)">Specialization</label>
+            <select class="filter-select" id="specFilter">
+              <option value="">All Specializations</option>
+              <option value="cardiology">Cardiology</option>
+              <option value="dermatology">Dermatology</option>
+              <option value="neurology">Neurology</option>
+              <option value="pediatrics">Pediatrics</option>
+              <option value="orthopedics">Orthopedics</option>
+              <option value="gynecology">Gynecology</option>
+              <option value="psychiatry">Psychiatry</option>
+            </select>
+          </div>
+          <div class="col-md-3">
+            <label class="form-label" style="font-size:0.82rem;font-weight:600;color:var(--gray-500)">Availability</label>
+            <select class="filter-select" id="availFilter">
+              <option value="">All Status</option>
+              <option value="available">Available Now</option>
+              <option value="unavailable">Not Available</option>
+            </select>
+          </div>
+          <div class="col-md-1">
+            <button onclick="document.getElementById('doctorSearch').value='';document.getElementById('specFilter').value='';document.getElementById('availFilter').value='';document.querySelectorAll('.doctor-card-wrap').forEach(c=>c.style.display='')" style="width:100%;padding:0.75rem;background:white;border:1.5px solid var(--gray-200);border-radius:10px;cursor:pointer;color:var(--gray-500);font-size:0.85rem">
+              <i class="fas fa-redo"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Doctor Cards -->
+      <div class="row g-4">
+        <!-- Doctor 1 -->
+        <div class="col-md-6 col-lg-4 doctor-card-wrap animate-in delay-1" data-name="dr. sarah johnson" data-spec="cardiology" data-avail="available">
+          <div class="doctor-card">
+            <div class="doctor-card-img">
+              <i class="fas fa-user-md"></i>
+              <span class="availability-badge available">Available</span>
+            </div>
+            <div class="doctor-card-body">
+              <h5>Dr. Sarah Johnson</h5>
+              <div class="doc-speciality"><i class="fas fa-heart me-1"></i> Cardiology</div>
+              <div class="doc-exp"><i class="fas fa-briefcase me-1"></i> 12 Years Experience</div>
+              <div class="doc-rating">
+                <span class="stars">★★★★★</span>
+                <span>4.9 (312 reviews)</span>
+              </div>
+              <div class="doc-actions">
+                <a href="#" class="btn-book" onclick="bookDoctor('Dr. Sarah Johnson','Cardiology')"><i class="fas fa-calendar-plus"></i> Book</a>
+                <a href="#" class="btn-chat" onclick="startChat('Dr. Sarah Johnson')"><i class="fas fa-comments"></i></a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- Doctor 2 -->
+        <div class="col-md-6 col-lg-4 doctor-card-wrap animate-in delay-2" data-name="dr. michael chen" data-spec="neurology" data-avail="available">
+          <div class="doctor-card">
+            <div class="doctor-card-img" style="background:linear-gradient(135deg,#ede9fe,#ddd6fe)">
+              <i class="fas fa-brain" style="color:var(--accent)"></i>
+              <span class="availability-badge available">Available</span>
+            </div>
+            <div class="doctor-card-body">
+              <h5>Dr. Michael Chen</h5>
+              <div class="doc-speciality"><i class="fas fa-brain me-1"></i> Neurology</div>
+              <div class="doc-exp"><i class="fas fa-briefcase me-1"></i> 15 Years Experience</div>
+              <div class="doc-rating">
+                <span class="stars">★★★★★</span>
+                <span>4.8 (248 reviews)</span>
+              </div>
+              <div class="doc-actions">
+                <a href="#" class="btn-book" onclick="bookDoctor('Dr. Michael Chen','Neurology')"><i class="fas fa-calendar-plus"></i> Book</a>
+                <a href="#" class="btn-chat" onclick="startChat('Dr. Michael Chen')"><i class="fas fa-comments"></i></a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- Doctor 3 -->
+        <div class="col-md-6 col-lg-4 doctor-card-wrap animate-in delay-3" data-name="dr. priya sharma" data-spec="dermatology" data-avail="unavailable">
+          <div class="doctor-card">
+            <div class="doctor-card-img" style="background:linear-gradient(135deg,#fef3c7,#fde68a)">
+              <i class="fas fa-allergies" style="color:var(--warning)"></i>
+              <span class="availability-badge unavailable">Unavailable</span>
+            </div>
+            <div class="doctor-card-body">
+              <h5>Dr. Priya Sharma</h5>
+              <div class="doc-speciality"><i class="fas fa-allergies me-1"></i> Dermatology</div>
+              <div class="doc-exp"><i class="fas fa-briefcase me-1"></i> 8 Years Experience</div>
+              <div class="doc-rating">
+                <span class="stars">★★★★☆</span>
+                <span>4.6 (189 reviews)</span>
+              </div>
+              <div class="doc-actions">
+                <a href="#" class="btn-book" onclick="bookDoctor('Dr. Priya Sharma','Dermatology')"><i class="fas fa-calendar-plus"></i> Book</a>
+                <a href="#" class="btn-chat" onclick="startChat('Dr. Priya Sharma')"><i class="fas fa-comments"></i></a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- Doctor 4 -->
+        <div class="col-md-6 col-lg-4 doctor-card-wrap animate-in delay-1" data-name="dr. james wilson" data-spec="pediatrics" data-avail="available">
+          <div class="doctor-card">
+            <div class="doctor-card-img" style="background:linear-gradient(135deg,#d1fae5,#a7f3d0)">
+              <i class="fas fa-baby" style="color:var(--secondary)"></i>
+              <span class="availability-badge available">Available</span>
+            </div>
+            <div class="doctor-card-body">
+              <h5>Dr. James Wilson</h5>
+              <div class="doc-speciality"><i class="fas fa-baby me-1"></i> Pediatrics</div>
+              <div class="doc-exp"><i class="fas fa-briefcase me-1"></i> 10 Years Experience</div>
+              <div class="doc-rating">
+                <span class="stars">★★★★★</span>
+                <span>4.9 (421 reviews)</span>
+              </div>
+              <div class="doc-actions">
+                <a href="#" class="btn-book" onclick="bookDoctor('Dr. James Wilson','Pediatrics')"><i class="fas fa-calendar-plus"></i> Book</a>
+                <a href="#" class="btn-chat" onclick="startChat('Dr. James Wilson')"><i class="fas fa-comments"></i></a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- Doctor 5 -->
+        <div class="col-md-6 col-lg-4 doctor-card-wrap animate-in delay-2" data-name="dr. emily watson" data-spec="gynecology" data-avail="available">
+          <div class="doctor-card">
+            <div class="doctor-card-img" style="background:linear-gradient(135deg,#fce7f3,#fbcfe8)">
+              <i class="fas fa-venus" style="color:#ec4899"></i>
+              <span class="availability-badge available">Available</span>
+            </div>
+            <div class="doctor-card-body">
+              <h5>Dr. Emily Watson</h5>
+              <div class="doc-speciality"><i class="fas fa-venus me-1"></i> Gynecology</div>
+              <div class="doc-exp"><i class="fas fa-briefcase me-1"></i> 14 Years Experience</div>
+              <div class="doc-rating">
+                <span class="stars">★★★★★</span>
+                <span>4.8 (367 reviews)</span>
+              </div>
+              <div class="doc-actions">
+                <a href="#" class="btn-book" onclick="bookDoctor('Dr. Emily Watson','Gynecology')"><i class="fas fa-calendar-plus"></i> Book</a>
+                <a href="#" class="btn-chat" onclick="startChat('Dr. Emily Watson')"><i class="fas fa-comments"></i></a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- Doctor 6 -->
+        <div class="col-md-6 col-lg-4 doctor-card-wrap animate-in delay-3" data-name="dr. robert patel" data-spec="orthopedics" data-avail="unavailable">
+          <div class="doctor-card">
+            <div class="doctor-card-img" style="background:linear-gradient(135deg,#fee2e2,#fecaca)">
+              <i class="fas fa-bone" style="color:var(--danger)"></i>
+              <span class="availability-badge unavailable">Unavailable</span>
+            </div>
+            <div class="doctor-card-body">
+              <h5>Dr. Robert Patel</h5>
+              <div class="doc-speciality"><i class="fas fa-bone me-1"></i> Orthopedics</div>
+              <div class="doc-exp"><i class="fas fa-briefcase me-1"></i> 18 Years Experience</div>
+              <div class="doc-rating">
+                <span class="stars">★★★★☆</span>
+                <span>4.7 (298 reviews)</span>
+              </div>
+              <div class="doc-actions">
+                <a href="#" class="btn-book" onclick="bookDoctor('Dr. Robert Patel','Orthopedics')"><i class="fas fa-calendar-plus"></i> Book</a>
+                <a href="#" class="btn-chat" onclick="startChat('Dr. Robert Patel')"><i class="fas fa-comments"></i></a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================
+     APPOINTMENTS
+     ============================================ -->
+<section id="appointments" class="page-section">
+  <div class="page-header">
+    <div class="container">
+      <h1><i class="fas fa-calendar-check me-2"></i>Book Appointment</h1>
+      <p>Schedule your visit with a specialist in minutes</p>
+    </div>
+  </div>
+  <div style="padding:3rem 0;background:var(--gray-50)">
+    <div class="container">
+      <div class="row justify-content-center">
+        <div class="col-lg-7">
+          <div class="form-card animate-in">
+            <h4 style="font-family:var(--font-display);font-weight:700;color:var(--gray-900);margin-bottom:1.5rem">
+              <i class="fas fa-calendar-plus me-2" style="color:var(--primary)"></i>Appointment Details
+            </h4>
+            <form id="appointmentForm">
+              <div class="row g-3">
+                <div class="col-md-6">
+                  <label class="form-label"><i class="fas fa-user me-1" style="color:var(--primary)"></i> Patient Name *</label>
+                  <input type="text" class="form-control" id="patientName" placeholder="Your full name" required>
+                </div>
+                <div class="col-md-6">
+                  <label class="form-label"><i class="fas fa-user-md me-1" style="color:var(--primary)"></i> Select Doctor *</label>
+                  <select class="form-select" id="docName" required>
+                    <option value="">Choose a Doctor</option>
+                    <option>Dr. Sarah Johnson – Cardiology</option>
+                    <option>Dr. Michael Chen – Neurology</option>
+                    <option>Dr. Priya Sharma – Dermatology</option>
+                    <option>Dr. James Wilson – Pediatrics</option>
+                    <option>Dr. Emily Watson – Gynecology</option>
+                    <option>Dr. Robert Patel – Orthopedics</option>
+                  </select>
+                </div>
+                <div class="col-md-6">
+                  <label class="form-label"><i class="fas fa-calendar me-1" style="color:var(--primary)"></i> Appointment Date *</label>
+                  <input type="date" class="form-control" id="apptDate" required>
+                </div>
+                <div class="col-md-6">
+                  <label class="form-label"><i class="fas fa-clock me-1" style="color:var(--primary)"></i> Preferred Time *</label>
+                  <select class="form-select" id="apptTime" required>
+                    <option value="">Select Time Slot</option>
+                    <option>09:00 AM</option>
+                    <option>09:30 AM</option>
+                    <option>10:00 AM</option>
+                    <option>10:30 AM</option>
+                    <option>11:00 AM</option>
+                    <option>02:00 PM</option>
+                    <option>02:30 PM</option>
+                    <option>03:00 PM</option>
+                    <option>04:00 PM</option>
+                    <option>05:00 PM</option>
+                  </select>
+                </div>
+                <div class="col-md-6">
+                  <label class="form-label"><i class="fas fa-stethoscope me-1" style="color:var(--primary)"></i> Consultation Type</label>
+                  <select class="form-select">
+                    <option>In-Person Visit</option>
+                    <option>Video Consultation</option>
+                    <option>Phone Consultation</option>
+                  </select>
+                </div>
+                <div class="col-md-6">
+                  <label class="form-label"><i class="fas fa-phone me-1" style="color:var(--primary)"></i> Contact Number</label>
+                  <input type="tel" class="form-control" placeholder="+1 (555) 000-0000">
+                </div>
+                <div class="col-12">
+                  <label class="form-label"><i class="fas fa-notes-medical me-1" style="color:var(--primary)"></i> Problem Description</label>
+                  <textarea class="form-control" rows="4" placeholder="Describe your symptoms or reason for visit in detail..."></textarea>
+                </div>
+                <div class="col-12">
+                  <label class="form-label"><i class="fas fa-upload me-1" style="color:var(--primary)"></i> Upload Medical Reports (optional)</label>
+                  <div class="upload-area" id="uploadArea">
+                    <i class="fas fa-cloud-upload-alt"></i>
+                    <h6>Drag & drop files or click to browse</h6>
+                    <p>PDF, JPG, PNG — Max 10MB per file</p>
+                  </div>
+                  <input type="file" id="fileInput" multiple accept=".pdf,.jpg,.png" style="display:none">
+                  <div id="fileList" class="mt-2"></div>
+                </div>
+                <div class="col-12 mt-2">
+                  <button type="submit" class="btn-primary-custom">
+                    <i class="fas fa-calendar-check"></i> Confirm Appointment
+                  </button>
+                </div>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Appointment Confirmation Modal -->
+<div class="modal fade custom-modal" id="apptModal" tabindex="-1">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title"><i class="fas fa-check-circle me-2"></i>Appointment Confirmed!</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body text-center">
+        <div class="success-icon"><i class="fas fa-check"></i></div>
+        <h5 style="font-weight:700;color:var(--gray-900);margin-bottom:0.5rem">Booking Successful</h5>
+        <p style="color:var(--gray-400);font-size:0.9rem;margin-bottom:1.5rem">Your appointment has been scheduled. A confirmation email and SMS will be sent to you shortly.</p>
+        <div style="background:var(--gray-50);border-radius:12px;padding:1.25rem;text-align:left;border:1px solid var(--gray-200)">
+          <div class="d-flex justify-content-between mb-2">
+            <span style="font-size:0.82rem;color:var(--gray-400);font-weight:600">APPOINTMENT ID</span>
+            <span style="font-size:0.85rem;font-weight:700;color:var(--gray-800)">#MC-2025-0847</span>
+          </div>
+          <div class="d-flex justify-content-between mb-2">
+            <span style="font-size:0.82rem;color:var(--gray-400);font-weight:600">STATUS</span>
+            <span class="status-badge confirmed">Confirmed</span>
+          </div>
+          <div class="d-flex justify-content-between">
+            <span style="font-size:0.82rem;color:var(--gray-400);font-weight:600">REMINDER</span>
+            <span style="font-size:0.85rem;color:var(--gray-700)">24 hrs before via SMS</span>
+          </div>
+        </div>
+        <div class="d-flex gap-2 mt-3">
+          <button data-bs-dismiss="modal" class="btn-primary-custom" style="flex:1;padding:0.7rem"><i class="fas fa-home me-1"></i>Back to Home</button>
+          <button data-bs-dismiss="modal" onclick="showPage('patient-dashboard')" class="btn-secondary-custom" style="flex:1;padding:0.7rem"><i class="fas fa-list me-1"></i>View Appointments</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ============================================
+     TELECONSULTATION
+     ============================================ -->
+<section id="teleconsultation" class="page-section">
+  <div class="page-header">
+    <div class="container">
+      <h1><i class="fas fa-video me-2"></i>Teleconsultation</h1>
+      <p>Connect with your doctor via video or chat</p>
+    </div>
+  </div>
+  <div style="padding:2rem 0;background:var(--gray-50)">
+    <div class="container">
+      <div class="row g-4">
+        <!-- Sidebar -->
+        <div class="col-lg-3">
+          <div class="form-card" style="padding:1.5rem;position:sticky;top:90px">
+            <div style="text-align:center;padding-bottom:1.25rem;border-bottom:1px solid var(--gray-200);margin-bottom:1.25rem">
+              <div style="width:72px;height:72px;border-radius:50%;background:linear-gradient(135deg,var(--primary),var(--secondary));color:white;display:flex;align-items:center;justify-content:center;font-size:2rem;margin:0 auto 0.75rem">
+                <i class="fas fa-user-md"></i>
+              </div>
+              <div style="font-weight:700;font-size:0.95rem;color:var(--gray-800)" id="chatDoctorName">Dr. Sarah Johnson</div>
+              <div style="font-size:0.78rem;color:var(--primary);font-weight:600">Cardiologist</div>
+              <div style="font-size:0.75rem;color:var(--gray-400);margin-top:0.25rem">⭐ 4.9 • 12 yrs exp</div>
+              <div style="display:inline-flex;align-items:center;gap:0.35rem;background:#d1fae5;color:var(--secondary);padding:0.25rem 0.75rem;border-radius:100px;font-size:0.75rem;font-weight:600;margin-top:0.5rem">
+                <span style="width:6px;height:6px;border-radius:50%;background:var(--secondary);display:inline-block"></span>
+                Online
+              </div>
+            </div>
+            <div style="font-size:0.78rem;font-weight:600;text-transform:uppercase;letter-spacing:0.06em;color:var(--gray-400);margin-bottom:0.75rem">Patient</div>
+            <div style="display:flex;align-items:center;gap:0.75rem">
+              <div style="width:40px;height:40px;border-radius:50%;background:var(--primary-light);color:var(--primary);display:flex;align-items:center;justify-content:center">
+                <i class="fas fa-user"></i>
+              </div>
+              <div>
+                <div style="font-weight:600;font-size:0.88rem;color:var(--gray-800)">John Smith</div>
+                <div style="font-size:0.75rem;color:var(--gray-400)">Patient ID: #P-4782</div>
+              </div>
+            </div>
+            <div class="divider"></div>
+            <div style="font-size:0.78rem;font-weight:600;text-transform:uppercase;letter-spacing:0.06em;color:var(--gray-400);margin-bottom:0.75rem">Session Info</div>
+            <div style="font-size:0.82rem;color:var(--gray-500);display:flex;flex-direction:column;gap:0.5rem">
+              <div><i class="fas fa-calendar me-2" style="color:var(--primary)"></i>Dec 15, 2025</div>
+              <div><i class="fas fa-clock me-2" style="color:var(--primary)"></i>10:00 AM – 10:30 AM</div>
+              <div><i class="fas fa-stopwatch me-2" style="color:var(--primary)"></i>Duration: <span id="callTimer">00:00</span></div>
+              <div><i class="fas fa-circle me-2" style="color:var(--gray-300)" id="callStatusIcon"></i>Status: <span id="callStatus" style="color:var(--gray-400)">Idle</span></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Main consultation area -->
+        <div class="col-lg-9">
+          <!-- Video area -->
+          <div class="form-card mb-3" style="padding:1.5rem">
+            <div class="d-flex justify-content-between align-items-center mb-3">
+              <h6 style="font-weight:700;color:var(--gray-800);margin:0"><i class="fas fa-video me-2" style="color:var(--primary)"></i>Video Consultation</h6>
+            </div>
+            <div class="video-container">
+              <div class="video-placeholder" id="videoPlaceholder">
+                <i class="fas fa-video-slash"></i>
+                <div style="font-size:0.9rem">Video call is not active</div>
+                <div style="font-size:0.78rem;margin-top:0.25rem">Click "Start Video Call" to begin</div>
+              </div>
+              <div class="video-controls">
+                <button class="video-btn green" onclick="startVideoCall()" title="Start Call"><i class="fas fa-phone"></i></button>
+                <button class="video-btn gray" id="muteBtn" onclick="toggleMute()" title="Mute"><i class="fas fa-microphone"></i></button>
+                <button class="video-btn gray" onclick="showToast('info','Camera','Camera toggled.')" title="Camera"><i class="fas fa-camera"></i></button>
+                <button class="video-btn gray" onclick="showToast('info','Screen Share','Screen sharing started.')" title="Share Screen"><i class="fas fa-desktop"></i></button>
+                <button class="video-btn red" onclick="endCall()" title="End Call"><i class="fas fa-phone-slash"></i></button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Chat area -->
+          <div class="form-card" style="padding:1.5rem">
+            <h6 style="font-weight:700;color:var(--gray-800);margin-bottom:1rem"><i class="fas fa-comments me-2" style="color:var(--primary)"></i>Message Chat</h6>
+            <div class="chat-container">
+              <div class="chat-messages" id="chatMessages">
+                <div class="message">
+                  <div class="message-avatar" style="background:linear-gradient(135deg,var(--secondary),var(--secondary-dark))"><i class="fas fa-user-md"></i></div>
+                  <div>
+                    <div class="message-bubble">Hello! I'm Dr. Sarah Johnson. How are you feeling today? Please describe your symptoms.</div>
+                    <div class="message-time">10:00 AM</div>
+                  </div>
+                </div>
+                <div class="message sent">
+                  <div class="message-avatar"><i class="fas fa-user"></i></div>
+                  <div>
+                    <div class="message-bubble">Hi Doctor! I've been having chest pain and shortness of breath for the past 2 days.</div>
+                    <div class="message-time">10:02 AM</div>
+                  </div>
+                </div>
+                <div class="message">
+                  <div class="message-avatar" style="background:linear-gradient(135deg,var(--secondary),var(--secondary-dark))"><i class="fas fa-user-md"></i></div>
+                  <div>
+                    <div class="message-bubble">I understand your concern. On a scale of 1-10, how severe is the chest pain? Does it radiate to your arm or jaw?</div>
+                    <div class="message-time">10:03 AM</div>
+                  </div>
+                </div>
+              </div>
+              <div class="chat-input-wrap">
+                <button style="background:none;border:none;color:var(--gray-400);cursor:pointer;padding:0.25rem;font-size:1.1rem" onclick="showToast('info','Attachment','File upload in progress.')"><i class="fas fa-paperclip"></i></button>
+                <input class="chat-input" id="chatInput" placeholder="Type your message...">
+                <button class="btn-send" id="sendBtn"><i class="fas fa-paper-plane"></i></button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================
+     NOTIFICATIONS
+     ============================================ -->
+<section id="notifications" class="page-section">
+  <div class="page-header">
+    <div class="container">
+      <h1><i class="fas fa-bell me-2"></i>Notifications & Reminders</h1>
+      <p>Stay on top of your appointments and prescriptions</p>
+    </div>
+  </div>
+  <div style="padding:3rem 0;background:var(--gray-50)">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-lg-8">
+          <!-- Upcoming Appointments -->
+          <div class="form-card mb-4 animate-in">
+            <div class="d-flex justify-content-between align-items-center mb-3">
+              <h5 style="font-weight:700;color:var(--gray-900);margin:0"><i class="fas fa-calendar-alt me-2" style="color:var(--primary)"></i>Upcoming Appointments</h5>
+              <span class="status-badge confirmed">3 upcoming</span>
+            </div>
+            <div class="notification-item unread">
+              <div class="notif-icon blue" style="background:var(--primary-light);color:var(--primary)"><i class="fas fa-calendar-check"></i></div>
+              <div class="notif-content">
+                <strong>Cardiology Appointment</strong>
+                <p>Dr. Sarah Johnson • Tomorrow at 10:00 AM • Video Consultation</p>
+              </div>
+              <div>
+                <div class="notif-time">In 18 hours</div>
+                <button class="btn-book mt-1" style="font-size:0.72rem;padding:0.3rem 0.75rem;width:auto">Reschedule</button>
+              </div>
+            </div>
+            <div class="notification-item unread">
+              <div class="notif-icon green" style="background:#d1fae5;color:var(--secondary)"><i class="fas fa-video"></i></div>
+              <div class="notif-content">
+                <strong>Teleconsultation Follow-up</strong>
+                <p>Dr. Michael Chen • Dec 20, 2025 at 2:30 PM</p>
+              </div>
+              <div>
+                <div class="notif-time">In 5 days</div>
+              </div>
+            </div>
+            <div class="notification-item">
+              <div class="notif-icon" style="background:#ede9fe;color:var(--accent)"><i class="fas fa-heartbeat"></i></div>
+              <div class="notif-content">
+                <strong>Annual Health Checkup</strong>
+                <p>General Physician • Jan 5, 2026 at 9:00 AM</p>
+              </div>
+              <div>
+                <div class="notif-time">In 21 days</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Prescription notifications -->
+          <div class="form-card animate-in delay-1">
+            <h5 style="font-weight:700;color:var(--gray-900);margin-bottom:1rem"><i class="fas fa-pills me-2" style="color:var(--warning)"></i>Prescription Reminders</h5>
+            <div class="notification-item unread">
+              <div class="notif-icon" style="background:#fef3c7;color:var(--warning)"><i class="fas fa-clock"></i></div>
+              <div class="notif-content">
+                <strong>Medication Reminder – Amlodipine 5mg</strong>
+                <p>Take 1 tablet daily with food. Next dose: 8:00 PM tonight</p>
+              </div>
+              <button onclick="showToast('success','Marked as Taken','Medication logged for today.')" style="background:#d1fae5;border:none;color:var(--secondary);font-size:0.78rem;font-weight:600;padding:0.35rem 0.75rem;border-radius:6px;cursor:pointer;white-space:nowrap">Mark Taken</button>
+            </div>
+            <div class="notification-item">
+              <div class="notif-icon" style="background:#fef3c7;color:var(--warning)"><i class="fas fa-prescription-bottle"></i></div>
+              <div class="notif-content">
+                <strong>Refill Alert – Metformin 500mg</strong>
+                <p>Only 3 tablets remaining. Request refill from your doctor.</p>
+              </div>
+              <button onclick="showToast('success','Refill Requested','Your doctor will review and approve.')" style="background:var(--primary-light);border:none;color:var(--primary);font-size:0.78rem;font-weight:600;padding:0.35rem 0.75rem;border-radius:6px;cursor:pointer;white-space:nowrap">Request Refill</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right panel -->
+        <div class="col-lg-4">
+          <div class="form-card animate-in delay-2">
+            <h5 style="font-weight:700;color:var(--gray-900);margin-bottom:1rem"><i class="fas fa-envelope-open-text me-2" style="color:var(--secondary)"></i>Doctor Messages</h5>
+            <div style="background:var(--gray-50);border-radius:10px;padding:1rem;border:1px solid var(--gray-200);margin-bottom:0.75rem">
+              <div style="display:flex;align-items:center;gap:0.5rem;margin-bottom:0.5rem">
+                <div style="width:32px;height:32px;border-radius:50%;background:linear-gradient(135deg,var(--primary),var(--secondary));color:white;display:flex;align-items:center;justify-content:center;font-size:0.8rem"><i class="fas fa-user-md"></i></div>
+                <div><strong style="font-size:0.85rem;color:var(--gray-800)">Dr. Sarah Johnson</strong><div style="font-size:0.72rem;color:var(--gray-400)">2 hours ago</div></div>
+              </div>
+              <p style="font-size:0.82rem;color:var(--gray-500);margin:0">Your recent ECG results look good. Keep up with the medication and reduce sodium intake.</p>
+            </div>
+            <div style="background:var(--gray-50);border-radius:10px;padding:1rem;border:1px solid var(--gray-200)">
+              <div style="display:flex;align-items:center;gap:0.5rem;margin-bottom:0.5rem">
+                <div style="width:32px;height:32px;border-radius:50%;background:linear-gradient(135deg,var(--accent),#7c3aed);color:white;display:flex;align-items:center;justify-content:center;font-size:0.8rem"><i class="fas fa-user-md"></i></div>
+                <div><strong style="font-size:0.85rem;color:var(--gray-800)">Dr. Michael Chen</strong><div style="font-size:0.72rem;color:var(--gray-400)">Yesterday</div></div>
+              </div>
+              <p style="font-size:0.82rem;color:var(--gray-500);margin:0">Please bring your previous MRI scans to our next appointment. This will help us track progress.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================
+     FEEDBACK
+     ============================================ -->
+<section id="feedback" class="page-section">
+  <div class="page-header">
+    <div class="container">
+      <h1><i class="fas fa-star me-2"></i>Patient Feedback</h1>
+      <p>Share your experience and help others find great care</p>
+    </div>
+  </div>
+  <div style="padding:3rem 0;background:var(--gray-50)">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-lg-5">
+          <div class="form-card animate-in">
+            <h5 style="font-weight:700;color:var(--gray-900);margin-bottom:1.5rem"><i class="fas fa-pen me-2" style="color:var(--primary)"></i>Write a Review</h5>
+            <form id="feedbackForm">
+              <div class="mb-3">
+                <label class="form-label">Your Name</label>
+                <input type="text" class="form-control" id="feedName" placeholder="John Smith">
+              </div>
+              <div class="mb-3">
+                <label class="form-label">Select Doctor</label>
+                <select class="form-select" id="feedDoctor">
+                  <option>Dr. Sarah Johnson – Cardiology</option>
+                  <option>Dr. Michael Chen – Neurology</option>
+                  <option>Dr. Priya Sharma – Dermatology</option>
+                  <option>Dr. James Wilson – Pediatrics</option>
+                  <option>Dr. Emily Watson – Gynecology</option>
+                </select>
+              </div>
+              <div class="mb-3">
+                <label class="form-label">Your Rating</label>
+                <div class="star-rating-interactive" style="display:flex;gap:0.25rem;font-size:2rem;cursor:pointer">
+                  <label style="color:var(--gray-200)">★</label>
+                  <label style="color:var(--gray-200)">★</label>
+                  <label style="color:var(--gray-200)">★</label>
+                  <label style="color:var(--gray-200)">★</label>
+                  <label style="color:var(--gray-200)">★</label>
+                </div>
+                <input type="hidden" id="ratingValue" value="0">
+              </div>
+              <div class="mb-4">
+                <label class="form-label">Your Comments</label>
+                <textarea class="form-control" id="feedComment" rows="4" placeholder="Share your experience with this doctor..."></textarea>
+              </div>
+              <button type="submit" class="btn-primary-custom">
+                <i class="fas fa-paper-plane"></i> Submit Feedback
+              </button>
+            </form>
+          </div>
+        </div>
+        <div class="col-lg-7">
+          <div class="d-flex justify-content-between align-items-center mb-3 animate-in delay-1">
+            <h5 style="font-weight:700;color:var(--gray-900);margin:0"><i class="fas fa-comments me-2" style="color:var(--primary)"></i>Patient Reviews</h5>
+            <span style="font-size:0.82rem;color:var(--gray-400)">Showing recent reviews</span>
+          </div>
+          <div id="reviewsContainer">
+            <div class="review-card animate-in delay-2">
+              <div class="d-flex justify-content-between align-items-start mb-2">
+                <div class="d-flex align-items-center gap-2">
+                  <div style="width:36px;height:36px;border-radius:50%;background:linear-gradient(135deg,var(--primary),var(--secondary));display:flex;align-items:center;justify-content:center;color:white;font-size:0.85rem;font-weight:600">M</div>
+                  <div>
+                    <strong style="font-size:0.88rem;color:var(--gray-800)">Maria Thompson</strong>
+                    <div style="font-size:0.75rem;color:var(--gray-400)">Dr. Sarah Johnson – Cardiology</div>
+                  </div>
+                </div>
+                <div style="color:#f59e0b;font-size:1rem">★★★★★</div>
+              </div>
+              <p style="font-size:0.85rem;color:var(--gray-500);margin:0">Exceptional care and attention to detail. Dr. Johnson took the time to explain everything clearly and made me feel very comfortable during my teleconsultation.</p>
+              <div style="font-size:0.72rem;color:var(--gray-400);margin-top:0.5rem">December 10, 2025</div>
+            </div>
+            <div class="review-card animate-in delay-3">
+              <div class="d-flex justify-content-between align-items-start mb-2">
+                <div class="d-flex align-items-center gap-2">
+                  <div style="width:36px;height:36px;border-radius:50%;background:linear-gradient(135deg,var(--accent),#7c3aed);display:flex;align-items:center;justify-content:center;color:white;font-size:0.85rem;font-weight:600">A</div>
+                  <div>
+                    <strong style="font-size:0.88rem;color:var(--gray-800)">Alex Rodriguez</strong>
+                    <div style="font-size:0.75rem;color:var(--gray-400)">Dr. Michael Chen – Neurology</div>
+                  </div>
+                </div>
+                <div style="color:#f59e0b;font-size:1rem">★★★★☆</div>
+              </div>
+              <p style="font-size:0.85rem;color:var(--gray-500);margin:0">Very professional and knowledgeable. The video consultation was smooth and Dr. Chen diagnosed my condition accurately.</p>
+              <div style="font-size:0.72rem;color:var(--gray-400);margin-top:0.5rem">December 8, 2025</div>
+            </div>
+            <div class="review-card animate-in delay-4">
+              <div class="d-flex justify-content-between align-items-start mb-2">
+                <div class="d-flex align-items-center gap-2">
+                  <div style="width:36px;height:36px;border-radius:50%;background:linear-gradient(135deg,var(--secondary),var(--secondary-dark));display:flex;align-items:center;justify-content:center;color:white;font-size:0.85rem;font-weight:600">S</div>
+                  <div>
+                    <strong style="font-size:0.88rem;color:var(--gray-800)">Sophia Park</strong>
+                    <div style="font-size:0.75rem;color:var(--gray-400)">Dr. Priya Sharma – Dermatology</div>
+                  </div>
+                </div>
+                <div style="color:#f59e0b;font-size:1rem">★★★★★</div>
+              </div>
+              <p style="font-size:0.85rem;color:var(--gray-500);margin:0">MediConnect made it so easy to consult with a specialist from home. The platform is smooth and the doctors are genuinely caring!</p>
+              <div style="font-size:0.72rem;color:var(--gray-400);margin-top:0.5rem">December 5, 2025</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================
+     PATIENT DASHBOARD
+     ============================================ -->
+<section id="patient-dashboard" class="page-section">
+  <div class="page-header">
+    <div class="container">
+      <h1><i class="fas fa-th-large me-2"></i>Patient Dashboard</h1>
+      <p>Welcome back, John! Here's your health overview.</p>
+    </div>
+  </div>
+  <div style="padding:2rem 0;background:var(--gray-50)">
+    <div class="container">
+      <div class="row g-4">
+        <!-- Sidebar -->
+        <div class="col-lg-3">
+          <div class="dashboard-sidebar animate-in">
+            <div class="sidebar-profile">
+              <div class="sidebar-avatar"><i class="fas fa-user"></i></div>
+              <div class="sidebar-name">John Smith</div>
+              <div class="sidebar-role">Patient ID: #P-4782</div>
+            </div>
+            <div class="sidebar-nav">
+              <a href="#" class="sidebar-link active" data-tab="pd-overview"><i class="fas fa-th-large"></i>Overview</a>
+              <a href="#" class="sidebar-link" data-tab="pd-appointments"><i class="fas fa-calendar-alt"></i>Appointments</a>
+              <a href="#" class="sidebar-link" data-tab="pd-consultations"><i class="fas fa-history"></i>Past Consultations</a>
+              <a href="#" class="sidebar-link" data-tab="pd-prescriptions"><i class="fas fa-pills"></i>Prescriptions</a>
+              <a href="#" class="sidebar-link" data-tab="pd-reports"><i class="fas fa-file-medical"></i>Medical Reports</a>
+              <a href="#" class="sidebar-link" data-tab="pd-settings"><i class="fas fa-cog"></i>Profile Settings</a>
+              <div class="divider"></div>
+              <a href="#" class="sidebar-link" data-page="home" style="color:var(--danger)"><i class="fas fa-sign-out-alt"></i>Sign Out</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Main content -->
+        <div class="col-lg-9">
+
+          <!-- Overview Tab -->
+          <div id="pd-overview" class="dashboard-tab active">
+            <!-- Stats -->
+            <div class="row g-3 mb-4">
+              <div class="col-sm-6 col-lg-3 animate-in delay-1">
+                <div class="stat-card"><div class="stat-icon blue"><i class="fas fa-calendar-check"></i></div><div class="stat-info"><strong>3</strong><span>Upcoming Appts</span></div></div>
+              </div>
+              <div class="col-sm-6 col-lg-3 animate-in delay-2">
+                <div class="stat-card"><div class="stat-icon green"><i class="fas fa-video"></i></div><div class="stat-info"><strong>12</strong><span>Consultations</span></div></div>
+              </div>
+              <div class="col-sm-6 col-lg-3 animate-in delay-3">
+                <div class="stat-card"><div class="stat-icon purple"><i class="fas fa-pills"></i></div><div class="stat-info"><strong>4</strong><span>Prescriptions</span></div></div>
+              </div>
+              <div class="col-sm-6 col-lg-3 animate-in delay-4">
+                <div class="stat-card"><div class="stat-icon orange"><i class="fas fa-file-medical"></i></div><div class="stat-info"><strong>8</strong><span>Reports</span></div></div>
+              </div>
+            </div>
+
+            <!-- Upcoming appointments -->
+            <div class="form-card mb-4 animate-in">
+              <div class="d-flex justify-content-between align-items-center mb-3">
+                <h5 style="font-weight:700;color:var(--gray-900);margin:0">Upcoming Appointments</h5>
+                <button onclick="showPage('appointments')" class="btn-book" style="width:auto;padding:0.4rem 1rem;font-size:0.8rem"><i class="fas fa-plus me-1"></i>Book New</button>
+              </div>
+              <table class="appt-table">
+                <thead><tr><th>Doctor</th><th>Date & Time</th><th>Type</th><th>Status</th><th>Action</th></tr></thead>
+                <tbody>
+                  <tr>
+                    <td><strong>Dr. Sarah Johnson</strong><div style="font-size:0.78rem;color:var(--gray-400)">Cardiology</div></td>
+                    <td>Dec 15, 2025<div style="font-size:0.78rem;color:var(--gray-400)">10:00 AM</div></td>
+                    <td><i class="fas fa-video" style="color:var(--primary)"></i> Video</td>
+                    <td><span class="status-badge confirmed">Confirmed</span></td>
+                    <td><button onclick="showPage('teleconsultation')" class="btn-chat" style="font-size:0.78rem;padding:0.3rem 0.75rem">Join</button></td>
+                  </tr>
+                  <tr>
+                    <td><strong>Dr. Michael Chen</strong><div style="font-size:0.78rem;color:var(--gray-400)">Neurology</div></td>
+                    <td>Dec 20, 2025<div style="font-size:0.78rem;color:var(--gray-400)">2:30 PM</div></td>
+                    <td><i class="fas fa-hospital" style="color:var(--secondary)"></i> In-Person</td>
+                    <td><span class="status-badge pending">Pending</span></td>
+                    <td><button onclick="showToast('info','Cancelled','Appointment cancelled.')" style="background:#fee2e2;border:none;color:var(--danger);font-size:0.78rem;font-weight:600;padding:0.3rem 0.75rem;border-radius:6px;cursor:pointer">Cancel</button></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+
+            <!-- Prescriptions preview -->
+            <div class="animate-in delay-1">
+              <div class="d-flex justify-content-between align-items-center mb-3">
+                <h5 style="font-weight:700;color:var(--gray-900);margin:0">Recent Prescriptions</h5>
+              </div>
+              <div class="prescription-card">
+                <div class="prescription-header">
+                  <div><strong style="font-size:0.9rem;color:var(--gray-800)">Rx — Cardiac Medications</strong><div style="font-size:0.78rem;color:var(--gray-500)">Prescribed by Dr. Sarah Johnson • Dec 10, 2025</div></div>
+                  <button onclick="downloadPrescription()" class="btn-book" style="width:auto;padding:0.4rem 0.9rem;font-size:0.78rem"><i class="fas fa-download me-1"></i>Download PDF</button>
+                </div>
+                <div class="prescription-body">
+                  <table>
+                    <thead><tr><th>Medication</th><th>Dosage</th><th>Frequency</th><th>Duration</th></tr></thead>
+                    <tbody>
+                      <tr><td>Amlodipine</td><td>5mg</td><td>Once daily</td><td>30 days</td></tr>
+                      <tr><td>Metformin</td><td>500mg</td><td>Twice daily</td><td>60 days</td></tr>
+                      <tr><td>Aspirin</td><td>81mg</td><td>Once daily</td><td>Ongoing</td></tr>
+                    </tbody>
+                  </table>
+                  <div style="margin-top:1rem;padding-top:0.75rem;border-top:1px solid var(--gray-100);font-size:0.8rem;color:var(--gray-400)"><i class="fas fa-info-circle me-1"></i>Take all medications with food. Avoid grapefruit juice with Amlodipine.</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Other tabs placeholder content -->
+          <div id="pd-appointments" class="dashboard-tab" style="display:none">
+            <div class="form-card"><h5 style="font-weight:700;color:var(--gray-900)"><i class="fas fa-calendar-alt me-2" style="color:var(--primary)"></i>All Appointments</h5><p style="color:var(--gray-400);margin-top:0.5rem">Manage and track all your appointments here.</p></div>
+          </div>
+          <div id="pd-consultations" class="dashboard-tab" style="display:none">
+            <div class="form-card"><h5 style="font-weight:700;color:var(--gray-900)"><i class="fas fa-history me-2" style="color:var(--primary)"></i>Past Consultations</h5><p style="color:var(--gray-400);margin-top:0.5rem">View your consultation history.</p></div>
+          </div>
+          <div id="pd-prescriptions" class="dashboard-tab" style="display:none">
+            <div class="form-card"><h5 style="font-weight:700;color:var(--gray-900)"><i class="fas fa-pills me-2" style="color:var(--primary)"></i>My Prescriptions</h5><p style="color:var(--gray-400);margin-top:0.5rem">All prescriptions from your doctors.</p></div>
+          </div>
+          <div id="pd-reports" class="dashboard-tab" style="display:none">
+            <div class="form-card"><h5 style="font-weight:700;color:var(--gray-900);margin-bottom:1.25rem"><i class="fas fa-file-medical me-2" style="color:var(--primary)"></i>Upload Medical Report</h5><div class="upload-area" id="uploadArea2" onclick="document.getElementById('fileInput2').click()"><i class="fas fa-cloud-upload-alt"></i><h6>Drag & drop or click to upload</h6><p>Supports PDF, JPG, PNG — Max 10MB</p></div><input type="file" id="fileInput2" style="display:none" onchange="handleFiles(this.files)"><div id="fileList2" class="mt-2"></div></div>
+          </div>
+          <div id="pd-settings" class="dashboard-tab" style="display:none">
+            <div class="form-card"><h5 style="font-weight:700;color:var(--gray-900);margin-bottom:1.25rem"><i class="fas fa-cog me-2" style="color:var(--primary)"></i>Profile Settings</h5>
+            <div class="row g-3"><div class="col-md-6"><label class="form-label">Full Name</label><input class="form-control" value="John Smith"></div><div class="col-md-6"><label class="form-label">Email</label><input class="form-control" value="john@example.com"></div><div class="col-md-6"><label class="form-label">Phone</label><input class="form-control" value="+1 (555) 123-4567"></div><div class="col-md-6"><label class="form-label">Date of Birth</label><input class="form-control" type="date" value="1990-05-15"></div><div class="col-12"><button class="btn-primary-custom" onclick="showToast('success','Profile Updated','Your changes have been saved.')"><i class="fas fa-save me-1"></i>Save Changes</button></div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================
+     DOCTOR DASHBOARD
+     ============================================ -->
+<section id="doctor-dashboard" class="page-section">
+  <div class="page-header">
+    <div class="container">
+      <h1><i class="fas fa-th-large me-2"></i>Doctor Dashboard</h1>
+      <p>Good morning, Dr. Johnson! Here's your schedule today.</p>
+    </div>
+  </div>
+  <div style="padding:2rem 0;background:var(--gray-50)">
+    <div class="container">
+      <div class="row g-4">
+        <!-- Sidebar -->
+        <div class="col-lg-3">
+          <div class="dashboard-sidebar animate-in">
+            <div class="sidebar-profile" style="background:linear-gradient(135deg,var(--secondary),var(--secondary-dark))">
+              <div class="sidebar-avatar"><i class="fas fa-user-md"></i></div>
+              <div class="sidebar-name">Dr. Sarah Johnson</div>
+              <div class="sidebar-role">Cardiologist • 12 yrs exp</div>
+            </div>
+            <div class="sidebar-nav">
+              <!-- Availability toggle -->
+              <div class="avail-toggle" style="margin:0.75rem 0">
+                <label class="toggle-switch">
+                  <input type="checkbox" id="availToggle" checked>
+                  <span class="toggle-slider"></span>
+                </label>
+                <div>
+                  <div style="font-size:0.82rem;font-weight:700;color:var(--gray-700)">Status</div>
+                  <div id="availStatus" style="font-size:0.78rem;font-weight:600;color:var(--secondary)">Available</div>
+                </div>
+              </div>
+              <a href="#" class="sidebar-link active" data-tab="dd-overview"><i class="fas fa-th-large"></i>Overview</a>
+              <a href="#" class="sidebar-link" data-tab="dd-patients"><i class="fas fa-users"></i>Patient List</a>
+              <a href="#" class="sidebar-link" data-tab="dd-prescription"><i class="fas fa-prescription"></i>Write Prescription</a>
+              <a href="#" class="sidebar-link" data-tab="dd-feedback"><i class="fas fa-star"></i>View Feedback</a>
+              <a href="#" class="sidebar-link" data-tab="dd-settings"><i class="fas fa-cog"></i>Profile Settings</a>
+              <div class="divider"></div>
+              <a href="#" class="sidebar-link" data-page="home" style="color:var(--danger)"><i class="fas fa-sign-out-alt"></i>Sign Out</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Main content -->
+        <div class="col-lg-9">
+          <div id="dd-overview" class="dashboard-tab active">
+            <div class="row g-3 mb-4">
+              <div class="col-sm-6 col-lg-3 animate-in delay-1">
+                <div class="stat-card"><div class="stat-icon blue"><i class="fas fa-calendar-day"></i></div><div class="stat-info"><strong>8</strong><span>Today's Appts</span></div></div>
+              </div>
+              <div class="col-sm-6 col-lg-3 animate-in delay-2">
+                <div class="stat-card"><div class="stat-icon green"><i class="fas fa-users"></i></div><div class="stat-info"><strong>142</strong><span>Total Patients</span></div></div>
+              </div>
+              <div class="col-sm-6 col-lg-3 animate-in delay-3">
+                <div class="stat-card"><div class="stat-icon purple"><i class="fas fa-star"></i></div><div class="stat-info"><strong>4.9</strong><span>Rating</span></div></div>
+              </div>
+              <div class="col-sm-6 col-lg-3 animate-in delay-4">
+                <div class="stat-card"><div class="stat-icon orange"><i class="fas fa-comment-dots"></i></div><div class="stat-info"><strong>312</strong><span>Reviews</span></div></div>
+              </div>
+            </div>
+
+            <!-- Today's schedule -->
+            <div class="form-card animate-in">
+              <h5 style="font-weight:700;color:var(--gray-900);margin-bottom:1rem"><i class="fas fa-calendar-day me-2" style="color:var(--primary)"></i>Today's Schedule</h5>
+              <table class="appt-table">
+                <thead><tr><th>Patient</th><th>Time</th><th>Type</th><th>Status</th><th>Action</th></tr></thead>
+                <tbody>
+                  <tr>
+                    <td><strong>John Smith</strong><div style="font-size:0.78rem;color:var(--gray-400)">#P-4782 • Chest pain</div></td>
+                    <td>10:00 AM</td>
+                    <td><i class="fas fa-video" style="color:var(--primary)"></i> Video</td>
+                    <td><span class="status-badge confirmed">Confirmed</span></td>
+                    <td><button onclick="showPage('teleconsultation')" class="btn-chat" style="font-size:0.78rem;padding:0.3rem 0.75rem">Start Call</button></td>
+                  </tr>
+                  <tr>
+                    <td><strong>Maria Davis</strong><div style="font-size:0.78rem;color:var(--gray-400)">#P-3291 • Follow-up</div></td>
+                    <td>11:30 AM</td>
+                    <td><i class="fas fa-hospital" style="color:var(--secondary)"></i> In-Person</td>
+                    <td><span class="status-badge pending">Pending</span></td>
+                    <td><button onclick="showToast('success','Confirmed','Appointment marked as confirmed.')" style="background:#d1fae5;border:none;color:var(--secondary);font-size:0.78rem;font-weight:600;padding:0.3rem 0.75rem;border-radius:6px;cursor:pointer">Confirm</button></td>
+                  </tr>
+                  <tr>
+                    <td><strong>Alex Turner</strong><div style="font-size:0.78rem;color:var(--gray-400)">#P-5103 • Blood pressure</div></td>
+                    <td>2:00 PM</td>
+                    <td><i class="fas fa-phone" style="color:var(--warning)"></i> Phone</td>
+                    <td><span class="status-badge completed">Completed</span></td>
+                    <td><button onclick="showToast('success','Notes Saved','Consultation notes saved.')" style="background:var(--primary-light);border:none;color:var(--primary);font-size:0.78rem;font-weight:600;padding:0.3rem 0.75rem;border-radius:6px;cursor:pointer">Notes</button></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <!-- Patient List -->
+          <div id="dd-patients" class="dashboard-tab" style="display:none">
+            <div class="form-card">
+              <h5 style="font-weight:700;color:var(--gray-900);margin-bottom:1rem"><i class="fas fa-users me-2" style="color:var(--primary)"></i>Patient List</h5>
+              <div class="search-input-wrap mb-3"><i class="fas fa-search"></i><input type="text" class="search-input" placeholder="Search patients..."></div>
+              <table class="appt-table">
+                <thead><tr><th>Patient</th><th>Last Visit</th><th>Condition</th><th>Action</th></tr></thead>
+                <tbody>
+                  <tr><td><strong>John Smith</strong><div style="font-size:0.78rem;color:var(--gray-400)">Age 35 • Male</div></td><td>Dec 10, 2025</td><td>Hypertension</td><td><button onclick="showPage('teleconsultation')" class="btn-chat" style="font-size:0.78rem;padding:0.3rem 0.75rem">Consult</button></td></tr>
+                  <tr><td><strong>Maria Davis</strong><div style="font-size:0.78rem;color:var(--gray-400)">Age 42 • Female</div></td><td>Nov 28, 2025</td><td>Arrhythmia</td><td><button onclick="showPage('teleconsultation')" class="btn-chat" style="font-size:0.78rem;padding:0.3rem 0.75rem">Consult</button></td></tr>
+                  <tr><td><strong>Alex Turner</strong><div style="font-size:0.78rem;color:var(--gray-400)">Age 58 • Male</div></td><td>Dec 5, 2025</td><td>Coronary disease</td><td><button onclick="showPage('teleconsultation')" class="btn-chat" style="font-size:0.78rem;padding:0.3rem 0.75rem">Consult</button></td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <!-- Write Prescription -->
+          <div id="dd-prescription" class="dashboard-tab" style="display:none">
+            <div class="form-card">
+              <h5 style="font-weight:700;color:var(--gray-900);margin-bottom:1.5rem"><i class="fas fa-prescription me-2" style="color:var(--primary)"></i>Write Prescription</h5>
+              <form id="prescriptionForm">
+                <div class="row g-3">
+                  <div class="col-md-6"><label class="form-label">Patient Name</label><select class="form-select"><option>John Smith (#P-4782)</option><option>Maria Davis (#P-3291)</option><option>Alex Turner (#P-5103)</option></select></div>
+                  <div class="col-md-6"><label class="form-label">Date</label><input type="date" class="form-control"></div>
+                  <div class="col-12"><label class="form-label">Diagnosis</label><input type="text" class="form-control" placeholder="Primary diagnosis"></div>
+                  <div class="col-12">
+                    <label class="form-label">Medications</label>
+                    <div style="border:1.5px solid var(--gray-200);border-radius:10px;overflow:hidden">
+                      <table style="width:100%;border-collapse:collapse">
+                        <thead style="background:var(--gray-50)"><tr><th style="padding:0.75rem;font-size:0.8rem;color:var(--gray-400);font-weight:600">Medication</th><th style="padding:0.75rem;font-size:0.8rem;color:var(--gray-400);font-weight:600">Dosage</th><th style="padding:0.75rem;font-size:0.8rem;color:var(--gray-400);font-weight:600">Frequency</th><th style="padding:0.75rem;font-size:0.8rem;color:var(--gray-400);font-weight:600">Duration</th></tr></thead>
+                        <tbody>
+                          <tr><td style="padding:0.5rem"><input class="form-control" style="font-size:0.85rem" placeholder="Medicine name"></td><td style="padding:0.5rem"><input class="form-control" style="font-size:0.85rem" placeholder="e.g. 10mg"></td><td style="padding:0.5rem"><select class="form-select" style="font-size:0.85rem"><option>Once daily</option><option>Twice daily</option><option>Thrice daily</option><option>As needed</option></select></td><td style="padding:0.5rem"><input class="form-control" style="font-size:0.85rem" placeholder="e.g. 30 days"></td></tr>
+                        </tbody>
+                      </table>
+                    </div>
+                  </div>
+                  <div class="col-12"><label class="form-label">Notes for Patient</label><textarea class="form-control" rows="3" placeholder="Special instructions, dietary advice..."></textarea></div>
+                  <div class="col-12"><button type="submit" class="btn-primary-custom"><i class="fas fa-paper-plane me-1"></i>Send Prescription</button></div>
+                </div>
+              </form>
+            </div>
+          </div>
+
+          <!-- View Feedback -->
+          <div id="dd-feedback" class="dashboard-tab" style="display:none">
+            <div class="form-card">
+              <h5 style="font-weight:700;color:var(--gray-900);margin-bottom:1rem"><i class="fas fa-star me-2" style="color:var(--warning)"></i>Patient Feedback</h5>
+              <div style="display:flex;gap:2rem;margin-bottom:1.5rem">
+                <div style="text-align:center"><div style="font-size:3rem;font-weight:700;color:var(--gray-900);font-family:var(--font-display)">4.9</div><div style="color:#f59e0b;font-size:1.3rem">★★★★★</div><div style="font-size:0.82rem;color:var(--gray-400)">312 reviews</div></div>
+                <div style="flex:1">
+                  <div style="display:flex;align-items:center;gap:1rem;margin-bottom:0.5rem"><span style="font-size:0.8rem;color:var(--gray-400);width:16px">5</span><div style="flex:1;background:var(--gray-100);border-radius:100px;height:8px;overflow:hidden"><div style="background:#f59e0b;height:100%;width:85%"></div></div><span style="font-size:0.8rem;color:var(--gray-400)">85%</span></div>
+                  <div style="display:flex;align-items:center;gap:1rem;margin-bottom:0.5rem"><span style="font-size:0.8rem;color:var(--gray-400);width:16px">4</span><div style="flex:1;background:var(--gray-100);border-radius:100px;height:8px;overflow:hidden"><div style="background:#f59e0b;height:100%;width:10%"></div></div><span style="font-size:0.8rem;color:var(--gray-400)">10%</span></div>
+                  <div style="display:flex;align-items:center;gap:1rem"><span style="font-size:0.8rem;color:var(--gray-400);width:16px">3</span><div style="flex:1;background:var(--gray-100);border-radius:100px;height:8px;overflow:hidden"><div style="background:#f59e0b;height:100%;width:5%"></div></div><span style="font-size:0.8rem;color:var(--gray-400)">5%</span></div>
+                </div>
+              </div>
+              <div class="review-card"><div class="d-flex justify-content-between mb-2"><strong style="font-size:0.88rem">Maria Thompson</strong><span style="color:#f59e0b">★★★★★</span></div><p style="font-size:0.85rem;color:var(--gray-500);margin:0">Exceptional care. Dr. Johnson is thorough and genuinely compassionate.</p></div>
+              <div class="review-card"><div class="d-flex justify-content-between mb-2"><strong style="font-size:0.88rem">Robert Kim</strong><span style="color:#f59e0b">★★★★★</span></div><p style="font-size:0.85rem;color:var(--gray-500);margin:0">Best cardiologist I've seen. Clear explanations, great bedside manner.</p></div>
+            </div>
+          </div>
+
+          <!-- Settings -->
+          <div id="dd-settings" class="dashboard-tab" style="display:none">
+            <div class="form-card">
+              <h5 style="font-weight:700;color:var(--gray-900);margin-bottom:1.25rem"><i class="fas fa-cog me-2" style="color:var(--primary)"></i>Profile Settings</h5>
+              <div class="row g-3">
+                <div class="col-md-6"><label class="form-label">Full Name</label><input class="form-control" value="Dr. Sarah Johnson"></div>
+                <div class="col-md-6"><label class="form-label">Specialization</label><select class="form-select"><option selected>Cardiology</option><option>General Medicine</option></select></div>
+                <div class="col-md-6"><label class="form-label">Email</label><input class="form-control" value="sarah.johnson@mediconnect.com"></div>
+                <div class="col-md-6"><label class="form-label">Phone</label><input class="form-control" value="+1 (555) 987-6543"></div>
+                <div class="col-md-6"><label class="form-label">Consultation Fee</label><input class="form-control" value="$150 per session"></div>
+                <div class="col-md-6"><label class="form-label">Working Hours</label><input class="form-control" value="9:00 AM – 5:00 PM"></div>
+                <div class="col-12"><button class="btn-primary-custom" onclick="showToast('success','Profile Updated','Your changes have been saved.')"><i class="fas fa-save me-1"></i>Save Changes</button></div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Scripts -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/js/bootstrap.bundle.min.js"></script>
+<script src="script.js"></script>
+
+<script>
+// Role toggle for register page
+function setRole(role) {
+  document.getElementById('userRole').value = role;
+  const patBtn = document.getElementById('rolePatientBtn');
+  const docBtn = document.getElementById('roleDoctorBtn');
+  const docFields = document.getElementById('doctorFields');
+  if (role === 'patient') {
+    patBtn.style.cssText = 'flex:1;background:white;color:var(--primary);font-weight:600;cursor:pointer;padding:0.6rem;border-radius:8px;box-shadow:var(--shadow-sm);border:none';
+    docBtn.style.cssText = 'flex:1;background:transparent;color:var(--gray-400);font-weight:600;cursor:pointer;padding:0.6rem;border-radius:8px;border:none';
+    docFields.style.display = 'none';
+  } else {
+    docBtn.style.cssText = 'flex:1;background:white;color:var(--secondary);font-weight:600;cursor:pointer;padding:0.6rem;border-radius:8px;box-shadow:var(--shadow-sm);border:none';
+    patBtn.style.cssText = 'flex:1;background:transparent;color:var(--gray-400);font-weight:600;cursor:pointer;padding:0.6rem;border-radius:8px;border:none';
+    docFields.style.display = '';
+  }
+}
+
+// Dashboard tabs - make all tabs work across both dashboards
+document.addEventListener('DOMContentLoaded', () => {
+  document.querySelectorAll('.sidebar-link[data-tab]').forEach(tab => {
+    tab.addEventListener('click', function(e) {
+      e.preventDefault();
+      const targetId = this.getAttribute('data-tab');
+      const parentDash = this.closest('.page-section');
+
+      // Remove active from all tabs in this dashboard
+      parentDash.querySelectorAll('.sidebar-link[data-tab]').forEach(t => t.classList.remove('active'));
+      this.classList.add('active');
+
+      // Hide/show tab content
+      parentDash.querySelectorAll('.dashboard-tab').forEach(t => t.style.display = 'none');
+      const target = document.getElementById(targetId);
+      if (target) target.style.display = 'block';
+    });
+  });
+});
+</script>
+</body>
+</html>
