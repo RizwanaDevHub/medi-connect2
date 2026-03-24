@@ -4,7 +4,7 @@ Project Overview
 MediConnect is a full stack web application that allows patients to check doctor availability, book appointments, and provide feedback. The system includes patient registration, login, appointment booking, doctor management, and feedback system using a Node.js backend and MySQL database.
 
 This platform helps patients connect with doctors easily and manage appointments online.
-
+netlify - https://69c26e90badf044ba1945978--exquisite-meringue-d90e5c.netlify.app/#doctors
 Tech Stack Used
 Frontend
 HTML
